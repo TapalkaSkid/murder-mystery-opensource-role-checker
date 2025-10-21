@@ -2,7 +2,7 @@
 ---- роль чекер, который отправляет на вебхук
 ---- использовать это так:
 ---- _G.webhook = "webhook here"
----- loadstring(game:HttpGet(""))()
+---- loadstring(game:HttpGet("https://raw.githubusercontent.com/TapalkaSkid/murder-mystery-opensource-role-checker/refs/heads/main/opensource.luau"))()
 
 ---- вот вся системка
 
